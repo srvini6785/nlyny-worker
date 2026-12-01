@@ -9,10 +9,10 @@
   "scripts": {
     "start": "electron .",
     "dev": "electron .",
-    "dist": "electron-builder --publish never --win nsis portable",
-    "dist:setup": "electron-builder --publish never --win nsis --x64",
-    "dist:portable": "electron-builder --publish never --win portable --x64",
-    "dist:dir": "electron-builder --publish never --win dir"
+    "dist": "electron-builder --win nsis portable",
+    "dist:setup": "electron-builder --win nsis --x64",
+    "dist:portable": "electron-builder --win portable --x64",
+    "dist:dir": "electron-builder --win dir"
   },
   "devDependencies": {
     "electron": "^45.5.0",
