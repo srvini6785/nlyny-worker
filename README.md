@@ -54,3 +54,9 @@ Fluxo de publicação recomendado:
 5. Distribuir uma primeira versão com o atualizador habilitado; os próximos computadores poderão verificar, baixar e instalar versões novas pelo próprio app.
 
 O atualizador não remove os dados locais em `%APPDATA%\\nlynyworker`; configurações e integrações permanecem no perfil do usuário, desde que a desinstalação não seja solicitada com remoção de dados.
+
+## Interface 0.4.0
+
+A interface desktop agora oferece quatro ambientes visuais persistentes: Aurora, Grafite, Papel e Oceano. A seleção fica salva nas preferências locais e respeita `prefers-reduced-motion` para reduzir animações quando o sistema solicitar.
+
+As integrações prioritárias usam um catálogo local de SVGs do Simple Icons, empacotado em `assets/brands.json`, para que as marcas apareçam mesmo sem internet. O fallback de iniciais continua disponível para plataformas sem um símbolo no catálogo.

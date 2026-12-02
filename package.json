@@ -1,6 +1,6 @@
 {
   "name": "nlynyworker",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "NlynyWorker — central desktop de marketing de afiliados com automação segura",
   "main": "src/main.js",
   "author": "NlynyWorker",
@@ -58,6 +58,7 @@
     }
   },
   "dependencies": {
-    "electron-updater": "^6.8.11"
+    "electron-updater": "^6.8.11",
+    "simple-icons": "^13.21.0"
   }
 }
