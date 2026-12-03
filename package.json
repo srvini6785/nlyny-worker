@@ -1,6 +1,6 @@
 {
   "name": "nlynyworker",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "NlynyWorker — central desktop de marketing de afiliados com automação segura",
   "main": "src/main.js",
   "author": "NlynyWorker",
